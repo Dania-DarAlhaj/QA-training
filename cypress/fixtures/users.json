@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Dania Dar-Alhaj",
+    "email": "dania@example.com",
+    "password": "Password123"
+  },
+  {
+    "name": "Ali Ahmad",
+    "email": "ali@example.com",
+    "password": "SecurePass456"
+  },
+  {
+    "name": "Sara Khalil",
+    "email": "sara@example.com",
+    "password": "MyPass789"
+  }
+]
