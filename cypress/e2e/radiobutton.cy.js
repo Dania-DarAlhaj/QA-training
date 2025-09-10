@@ -12,7 +12,7 @@ describe('Check checkboxes & radio buttons with .check()', () => {
       .check(['checkbox1'])
       .should('be.checked')
 
-    // Or: force check even if disabled (not recommended in real apps)
+    // force check even if disabled (not recommended in real apps)
     // cy.get('.action-checkboxes [type="checkbox"]')
     //   .check(['checkbox1', 'checkbox2'], { force: true })
     //   .should('be.checked')
