@@ -36,11 +36,11 @@ Cypress.Commands.add("login", (username, password) => {
 })
 */
 //this run only when use the reusable commands 
+
 /*
 Cypress.Commands.add("logout", () => {
   cy.contains('Logout').click()
 })
-
 */
 
 
@@ -50,7 +50,8 @@ Cypress.Commands.add("logout", () => {
 
 
 
-/*
+
+
 
 Cypress.Commands.add("fillForm", (firstName, lastName, email, gender, mobile) => {
   cy.visit("https://demoqa.com/automation-practice-form")
@@ -65,7 +66,7 @@ Cypress.Commands.add("fillForm", (firstName, lastName, email, gender, mobile) =>
 
   cy.get("#submit").click()
 })
-*/
+
 
 //last secound 
 
@@ -89,6 +90,9 @@ Cypress.Commands.add("fillFormAndValidate", (firstName, lastName, email, gender,
 })
 */
 
+
+
+/*
 Cypress.Commands.add("fillForm", (firstName, lastName, email, gender, mobile) => {
   cy.visit("https://demoqa.com/automation-practice-form")
 
@@ -100,3 +104,4 @@ Cypress.Commands.add("fillForm", (firstName, lastName, email, gender, mobile) =>
 
   cy.get("#submit").click()
 })
+*/

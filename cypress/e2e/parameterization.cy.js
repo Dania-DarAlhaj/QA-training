@@ -12,7 +12,7 @@ describe('Parametrize test inputs with fixture values', () => {
         // Assertion
         cy.get('.action-email').should('have.value', user.email)
 
-        cy.wait(500) // optional
+        cy.wait(500) 
       })
     })
   })

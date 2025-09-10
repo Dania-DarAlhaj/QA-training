@@ -1,6 +1,6 @@
 describe('Type into input fields', () => {
   it('Types text into an input field', () => {
-    // Open Cypress example page
+ 
     cy.visit('https://example.cypress.io/commands/actions')
 
     // Select an input field (here the one with class="action-email")
